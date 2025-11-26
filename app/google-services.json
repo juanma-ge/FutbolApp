@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619149078056",
+    "project_id": "futbolapp-4aa60",
+    "storage_bucket": "futbolapp-4aa60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619149078056:android:10287a62dad13600774f1d",
+        "android_client_info": {
+          "package_name": "com.juanma.futbolapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYqPPpApVW9uBgsy79l-PSD6qvojJ7fa8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
